@@ -1,0 +1,371 @@
+{
+  "evalVersion": "eval-0.1.0",
+  "serviceVersion": "0.3.0",
+  "runId": "20261121-215504",
+  "startedAt": "2026-11-21T21:55:04.4838037+00:00",
+  "timeZoneId": "Pacific/Honolulu",
+  "note": "round 2: dropped connection is transient (503)",
+  "runs": [
+    {
+      "run": 1,
+      "cases": [
+        {
+          "id": "C1",
+          "pass": true,
+          "reason": "",
+          "requests": 400,
+          "statusCounts": {
+            "409": 100,
+            "200": 100
+          },
+          "p50Ms": 972.287,
+          "p95Ms": 1238.9921,
+          "wallMs": 1276.936685,
+          "maxInFlight": 200
+        },
+        {
+          "id": "C2",
+          "pass": true,
+          "reason": "",
+          "requests": 40,
+          "statusCounts": {
+            "409": 5,
+            "200": 15
+          },
+          "p50Ms": 74.68,
+          "p95Ms": 108.1673,
+          "wallMs": 108.658967,
+          "maxInFlight": 20
+        },
+        {
+          "id": "C4",
+          "pass": true,
+          "reason": "",
+          "requests": 200,
+          "statusCounts": {
+            "409": 54,
+            "200": 46
+          },
+          "p50Ms": 604.7431,
+          "p95Ms": 822.7198,
+          "wallMs": 845.933575,
+          "maxInFlight": 100
+        },
+        {
+          "id": "C6",
+          "pass": true,
+          "reason": "",
+          "requests": 2,
+          "statusCounts": {
+            "404": 1
+          },
+          "p50Ms": 2.8298,
+          "p95Ms": 2.8298,
+          "wallMs": 2.830483,
+          "maxInFlight": 1
+        },
+        {
+          "id": "C7",
+          "pass": true,
+          "reason": "",
+          "requests": 30,
+          "statusCounts": {
+            "409": 10,
+            "200": 10
+          },
+          "p50Ms": 49.0584,
+          "p95Ms": 70.0677,
+          "wallMs": 70.719107,
+          "maxInFlight": 20
+        },
+        {
+          "id": "C8",
+          "pass": true,
+          "reason": "",
+          "requests": 5,
+          "statusCounts": {
+            "401": 3,
+            "403": 1
+          },
+          "p50Ms": 3.4406,
+          "p95Ms": 13.631,
+          "wallMs": 32.832416,
+          "maxInFlight": 1
+        }
+      ],
+      "chaosCases": [
+        {
+          "id": "C14",
+          "pass": true,
+          "reason": "first[0/network_error:3 200:200 409/limit_exceeded:96 502:1] faultHits=4 retried=4 unsettled=0 released=200 spent=2000.0000 killed=fad060821ea2",
+          "requests": 604,
+          "statusCounts": {
+            "0": 3,
+            "409": 100,
+            "200": 200,
+            "502": 1
+          },
+          "p50Ms": 9.3468,
+          "p95Ms": 36.9635,
+          "wallMs": 50328.685206,
+          "maxInFlight": 9
+        },
+        {
+          "id": "C15",
+          "pass": true,
+          "reason": "first[200:100 409/limit_exceeded:69 503/database_unavailable:31] faultHits=31 500=0 503=31 retryRounds=3 unsettled=0 released=100 spent=1000.0000",
+          "requests": 469,
+          "statusCounts": {
+            "409": 100,
+            "200": 100,
+            "503": 69
+          },
+          "p50Ms": 29.0272,
+          "p95Ms": 7862.6875,
+          "wallMs": 29105.538946,
+          "maxInFlight": 48
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "cases": [
+        {
+          "id": "C1",
+          "pass": true,
+          "reason": "",
+          "requests": 400,
+          "statusCounts": {
+            "409": 100,
+            "200": 100
+          },
+          "p50Ms": 857.5911,
+          "p95Ms": 1113.7902,
+          "wallMs": 1165.28186,
+          "maxInFlight": 200
+        },
+        {
+          "id": "C2",
+          "pass": true,
+          "reason": "",
+          "requests": 40,
+          "statusCounts": {
+            "409": 5,
+            "200": 15
+          },
+          "p50Ms": 87.1874,
+          "p95Ms": 118.6062,
+          "wallMs": 121.779742,
+          "maxInFlight": 20
+        },
+        {
+          "id": "C4",
+          "pass": true,
+          "reason": "",
+          "requests": 200,
+          "statusCounts": {
+            "409": 70,
+            "200": 30
+          },
+          "p50Ms": 213.8488,
+          "p95Ms": 298.2297,
+          "wallMs": 308.334216,
+          "maxInFlight": 100
+        },
+        {
+          "id": "C6",
+          "pass": true,
+          "reason": "",
+          "requests": 2,
+          "statusCounts": {
+            "404": 1
+          },
+          "p50Ms": 1.9524,
+          "p95Ms": 1.9524,
+          "wallMs": 1.952864,
+          "maxInFlight": 1
+        },
+        {
+          "id": "C7",
+          "pass": true,
+          "reason": "",
+          "requests": 30,
+          "statusCounts": {
+            "409": 10,
+            "200": 10
+          },
+          "p50Ms": 73.3502,
+          "p95Ms": 135.021,
+          "wallMs": 135.212167,
+          "maxInFlight": 20
+        },
+        {
+          "id": "C8",
+          "pass": true,
+          "reason": "",
+          "requests": 5,
+          "statusCounts": {
+            "401": 3,
+            "403": 1
+          },
+          "p50Ms": 2.0036,
+          "p95Ms": 5.2703,
+          "wallMs": 12.629825,
+          "maxInFlight": 1
+        }
+      ],
+      "chaosCases": [
+        {
+          "id": "C14",
+          "pass": true,
+          "reason": "first[200:200 409/limit_exceeded:99 502:1] faultHits=1 retried=1 unsettled=0 released=200 spent=2000.0000 killed=fad060821ea2",
+          "requests": 601,
+          "statusCounts": {
+            "409": 100,
+            "200": 200,
+            "502": 1
+          },
+          "p50Ms": 20.4054,
+          "p95Ms": 29.1348,
+          "wallMs": 6100.000513,
+          "maxInFlight": 3
+        },
+        {
+          "id": "C15",
+          "pass": true,
+          "reason": "first[200:100 409/limit_exceeded:83 503/database_unavailable:17] faultHits=17 500=0 503=17 retryRounds=3 unsettled=0 released=100 spent=1000.0000",
+          "requests": 425,
+          "statusCounts": {
+            "409": 100,
+            "200": 100,
+            "503": 25
+          },
+          "p50Ms": 27.4844,
+          "p95Ms": 9028.3144,
+          "wallMs": 30029.199496,
+          "maxInFlight": 49
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "cases": [
+        {
+          "id": "C1",
+          "pass": true,
+          "reason": "",
+          "requests": 400,
+          "statusCounts": {
+            "409": 100,
+            "200": 100
+          },
+          "p50Ms": 799.6805,
+          "p95Ms": 987.2746,
+          "wallMs": 1010.015029,
+          "maxInFlight": 200
+        },
+        {
+          "id": "C2",
+          "pass": true,
+          "reason": "",
+          "requests": 40,
+          "statusCounts": {
+            "409": 5,
+            "200": 15
+          },
+          "p50Ms": 53.8102,
+          "p95Ms": 83.5011,
+          "wallMs": 83.891498,
+          "maxInFlight": 20
+        },
+        {
+          "id": "C4",
+          "pass": true,
+          "reason": "",
+          "requests": 200,
+          "statusCounts": {
+            "409": 70,
+            "200": 30
+          },
+          "p50Ms": 210.4911,
+          "p95Ms": 294.4954,
+          "wallMs": 302.159445,
+          "maxInFlight": 100
+        },
+        {
+          "id": "C6",
+          "pass": true,
+          "reason": "",
+          "requests": 2,
+          "statusCounts": {
+            "404": 1
+          },
+          "p50Ms": 1.4722,
+          "p95Ms": 1.4722,
+          "wallMs": 1.472545,
+          "maxInFlight": 1
+        },
+        {
+          "id": "C7",
+          "pass": true,
+          "reason": "",
+          "requests": 30,
+          "statusCounts": {
+            "409": 10,
+            "200": 10
+          },
+          "p50Ms": 80.1283,
+          "p95Ms": 100.858,
+          "wallMs": 101.864697,
+          "maxInFlight": 20
+        },
+        {
+          "id": "C8",
+          "pass": true,
+          "reason": "",
+          "requests": 5,
+          "statusCounts": {
+            "401": 3,
+            "403": 1
+          },
+          "p50Ms": 1.0329,
+          "p95Ms": 20.6195,
+          "wallMs": 25.886754,
+          "maxInFlight": 1
+        }
+      ],
+      "chaosCases": [
+        {
+          "id": "C14",
+          "pass": true,
+          "reason": "first[0/network_error:1 200:200 409/limit_exceeded:99] faultHits=1 retried=1 unsettled=0 released=200 spent=2000.0000 killed=fad060821ea2",
+          "requests": 601,
+          "statusCounts": {
+            "0": 1,
+            "409": 100,
+            "200": 200
+          },
+          "p50Ms": 18.2255,
+          "p95Ms": 26.9869,
+          "wallMs": 42264.6119,
+          "maxInFlight": 3
+        },
+        {
+          "id": "C15",
+          "pass": true,
+          "reason": "first[200:100 409/limit_exceeded:68 503/database_unavailable:32] faultHits=32 500=0 503=32 retryRounds=3 unsettled=0 released=100 spent=1000.0000",
+          "requests": 470,
+          "statusCounts": {
+            "409": 100,
+            "200": 100,
+            "503": 70
+          },
+          "p50Ms": 27.4447,
+          "p95Ms": 8393.5864,
+          "wallMs": 29917.549678,
+          "maxInFlight": 48
+        }
+      ]
+    }
+  ]
+}

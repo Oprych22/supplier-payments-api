@@ -1,0 +1,112 @@
+{
+  "evalVersion": "eval-0.1.0",
+  "serviceVersion": "0.3.0",
+  "runId": "20261121-220454",
+  "startedAt": "2026-11-21T22:04:54.8278344+00:00",
+  "timeZoneId": "Pacific/Honolulu",
+  "note": "harder cases H1 H3 vs 0.3.0",
+  "runs": [
+    {
+      "run": 1,
+      "cases": [
+        {
+          "id": "H1",
+          "pass": true,
+          "reason": "",
+          "requests": 30,
+          "statusCounts": {
+            "409": 17,
+            "200": 3
+          },
+          "p50Ms": 86.5481,
+          "p95Ms": 102.8875,
+          "wallMs": 104.221016,
+          "maxInFlight": 20
+        },
+        {
+          "id": "H3",
+          "pass": true,
+          "reason": "",
+          "requests": 81,
+          "statusCounts": {
+            "409": 1,
+            "200": 60
+          },
+          "p50Ms": 28.1073,
+          "p95Ms": 67.7506,
+          "wallMs": 415.296874,
+          "maxInFlight": 40
+        }
+      ],
+      "chaosCases": []
+    },
+    {
+      "run": 2,
+      "cases": [
+        {
+          "id": "H1",
+          "pass": true,
+          "reason": "",
+          "requests": 30,
+          "statusCounts": {
+            "409": 17,
+            "200": 3
+          },
+          "p50Ms": 119.6867,
+          "p95Ms": 128.6061,
+          "wallMs": 129.605242,
+          "maxInFlight": 20
+        },
+        {
+          "id": "H3",
+          "pass": true,
+          "reason": "",
+          "requests": 81,
+          "statusCounts": {
+            "409": 1,
+            "200": 60
+          },
+          "p50Ms": 15.3282,
+          "p95Ms": 78.945,
+          "wallMs": 413.277492,
+          "maxInFlight": 40
+        }
+      ],
+      "chaosCases": []
+    },
+    {
+      "run": 3,
+      "cases": [
+        {
+          "id": "H1",
+          "pass": true,
+          "reason": "",
+          "requests": 30,
+          "statusCounts": {
+            "409": 17,
+            "200": 3
+          },
+          "p50Ms": 64.5737,
+          "p95Ms": 75.6094,
+          "wallMs": 86.626498,
+          "maxInFlight": 20
+        },
+        {
+          "id": "H3",
+          "pass": true,
+          "reason": "",
+          "requests": 81,
+          "statusCounts": {
+            "409": 1,
+            "200": 60
+          },
+          "p50Ms": 21.8137,
+          "p95Ms": 244.9282,
+          "wallMs": 601.797806,
+          "maxInFlight": 40
+        }
+      ],
+      "chaosCases": []
+    }
+  ]
+}

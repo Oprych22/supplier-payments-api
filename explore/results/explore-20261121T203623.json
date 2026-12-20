@@ -1,0 +1,311 @@
+{
+  "version": "explore-0.1",
+  "at": "2026-11-21T20:36:23.2861671Z",
+  "results": [
+    {
+      "scenario": "A1 naive read-sum-insert, READ COMMITTED",
+      "run": 1,
+      "accounts": 1,
+      "attempts": 200,
+      "outcomes": {
+        "released": 102,
+        "refused": 98
+      },
+      "overspentAccounts": 1,
+      "perAccount": [
+        {
+          "account": 1,
+          "paid": 1020.0000,
+          "limit": 1000,
+          "overspend": 20.0000
+        }
+      ],
+      "wallMs": 198,
+      "p50Ms": 152.5,
+      "p95Ms": 192.6,
+      "maxMs": 193.8
+    },
+    {
+      "scenario": "A2 conditional UPDATE on daily row",
+      "run": 1,
+      "accounts": 1,
+      "attempts": 200,
+      "outcomes": {
+        "released": 100,
+        "refused": 100
+      },
+      "overspentAccounts": 0,
+      "perAccount": [
+        {
+          "account": 1,
+          "paid": 1000.0000,
+          "limit": 1000,
+          "overspend": 0
+        }
+      ],
+      "wallMs": 319,
+      "p50Ms": 297.3,
+      "p95Ms": 311,
+      "maxMs": 311.5
+    },
+    {
+      "scenario": "A3 read-sum-insert, SERIALIZABLE",
+      "run": 1,
+      "accounts": 1,
+      "attempts": 200,
+      "outcomes": {
+        "deadlock": 198,
+        "released": 2
+      },
+      "overspentAccounts": 0,
+      "perAccount": [
+        {
+          "account": 1,
+          "paid": 20.0000,
+          "limit": 1000,
+          "overspend": 0
+        }
+      ],
+      "wallMs": 7745,
+      "p50Ms": 7712.8,
+      "p95Ms": 7726.6,
+      "maxMs": 7745.2
+    },
+    {
+      "scenario": "A5 conditional UPDATE, 50 accounts",
+      "run": 1,
+      "accounts": 50,
+      "attempts": 200,
+      "outcomes": {
+        "released": 200
+      },
+      "overspentAccounts": 0,
+      "perAccount": [],
+      "wallMs": 80,
+      "p50Ms": 19.6,
+      "p95Ms": 41.6,
+      "maxMs": 47.4
+    },
+    {
+      "scenario": "A1 naive read-sum-insert, READ COMMITTED",
+      "run": 2,
+      "accounts": 1,
+      "attempts": 200,
+      "outcomes": {
+        "released": 137,
+        "refused": 63
+      },
+      "overspentAccounts": 1,
+      "perAccount": [
+        {
+          "account": 1,
+          "paid": 1370.0000,
+          "limit": 1000,
+          "overspend": 370.0000
+        }
+      ],
+      "wallMs": 93,
+      "p50Ms": 44.2,
+      "p95Ms": 73.4,
+      "maxMs": 86.8
+    },
+    {
+      "scenario": "A2 conditional UPDATE on daily row",
+      "run": 2,
+      "accounts": 1,
+      "attempts": 200,
+      "outcomes": {
+        "released": 100,
+        "refused": 100
+      },
+      "overspentAccounts": 0,
+      "perAccount": [
+        {
+          "account": 1,
+          "paid": 1000.0000,
+          "limit": 1000,
+          "overspend": 0
+        }
+      ],
+      "wallMs": 298,
+      "p50Ms": 273,
+      "p95Ms": 281.1,
+      "maxMs": 283
+    },
+    {
+      "scenario": "A3 read-sum-insert, SERIALIZABLE",
+      "run": 2,
+      "accounts": 1,
+      "attempts": 200,
+      "outcomes": {
+        "deadlock": 198,
+        "released": 2
+      },
+      "overspentAccounts": 0,
+      "perAccount": [
+        {
+          "account": 1,
+          "paid": 20.0000,
+          "limit": 1000,
+          "overspend": 0
+        }
+      ],
+      "wallMs": 3187,
+      "p50Ms": 3155,
+      "p95Ms": 3176,
+      "maxMs": 3187.1
+    },
+    {
+      "scenario": "A5 conditional UPDATE, 50 accounts",
+      "run": 2,
+      "accounts": 50,
+      "attempts": 200,
+      "outcomes": {
+        "released": 200
+      },
+      "overspentAccounts": 0,
+      "perAccount": [],
+      "wallMs": 157,
+      "p50Ms": 51,
+      "p95Ms": 129.2,
+      "maxMs": 134.8
+    },
+    {
+      "scenario": "A1 naive read-sum-insert, READ COMMITTED",
+      "run": 3,
+      "accounts": 1,
+      "attempts": 200,
+      "outcomes": {
+        "released": 118,
+        "refused": 82
+      },
+      "overspentAccounts": 1,
+      "perAccount": [
+        {
+          "account": 1,
+          "paid": 1180.0000,
+          "limit": 1000,
+          "overspend": 180.0000
+        }
+      ],
+      "wallMs": 167,
+      "p50Ms": 33.7,
+      "p95Ms": 109.4,
+      "maxMs": 141.5
+    },
+    {
+      "scenario": "A2 conditional UPDATE on daily row",
+      "run": 3,
+      "accounts": 1,
+      "attempts": 200,
+      "outcomes": {
+        "released": 100,
+        "refused": 100
+      },
+      "overspentAccounts": 0,
+      "perAccount": [
+        {
+          "account": 1,
+          "paid": 1000.0000,
+          "limit": 1000,
+          "overspend": 0
+        }
+      ],
+      "wallMs": 480,
+      "p50Ms": 421.1,
+      "p95Ms": 460,
+      "maxMs": 462.9
+    },
+    {
+      "scenario": "A3 read-sum-insert, SERIALIZABLE",
+      "run": 3,
+      "accounts": 1,
+      "attempts": 200,
+      "outcomes": {
+        "deadlock": 198,
+        "released": 2
+      },
+      "overspentAccounts": 0,
+      "perAccount": [
+        {
+          "account": 1,
+          "paid": 20.0000,
+          "limit": 1000,
+          "overspend": 0
+        }
+      ],
+      "wallMs": 1818,
+      "p50Ms": 1759.3,
+      "p95Ms": 1800.1,
+      "maxMs": 1809.7
+    },
+    {
+      "scenario": "A5 conditional UPDATE, 50 accounts",
+      "run": 3,
+      "accounts": 50,
+      "attempts": 200,
+      "outcomes": {
+        "released": 200
+      },
+      "overspentAccounts": 0,
+      "perAccount": [],
+      "wallMs": 71,
+      "p50Ms": 13.9,
+      "p95Ms": 23.5,
+      "maxMs": 31.2
+    },
+    {
+      "scenario": "A4 timezones",
+      "checks": [
+        {
+          "tzId": "America/New_York",
+          "localDay": "2026-03-08",
+          "startUtc": "2026-03-08T05:00:00Z",
+          "endUtc": "2026-03-09T04:00:00Z",
+          "hours": 23,
+          "lastMinuteLocalDay": "2026-03-08"
+        },
+        {
+          "tzId": "America/New_York",
+          "localDay": "2026-11-01",
+          "startUtc": "2026-11-01T04:00:00Z",
+          "endUtc": "2026-11-02T05:00:00Z",
+          "hours": 25,
+          "lastMinuteLocalDay": "2026-11-01"
+        },
+        {
+          "tzId": "Europe/London",
+          "localDay": "2026-03-29",
+          "startUtc": "2026-03-29T00:00:00Z",
+          "endUtc": "2026-03-29T23:00:00Z",
+          "hours": 23,
+          "lastMinuteLocalDay": "2026-03-29"
+        },
+        {
+          "tzId": "Europe/London",
+          "localDay": "2026-10-25",
+          "startUtc": "2026-10-24T23:00:00Z",
+          "endUtc": "2026-10-26T00:00:00Z",
+          "hours": 25,
+          "lastMinuteLocalDay": "2026-10-25"
+        },
+        {
+          "tzId": "Asia/Kolkata",
+          "localDay": "2026-11-21",
+          "startUtc": "2026-11-20T18:30:00Z",
+          "endUtc": "2026-11-21T18:30:00Z",
+          "hours": 24,
+          "lastMinuteLocalDay": "2026-11-21"
+        },
+        {
+          "tzId": "Eastern Standard Time",
+          "localDay": "2026-11-21",
+          "startUtc": "2026-11-21T05:00:00Z",
+          "endUtc": "2026-11-22T05:00:00Z",
+          "hours": 24,
+          "lastMinuteLocalDay": "2026-11-21"
+        }
+      ]
+    }
+  ]
+}

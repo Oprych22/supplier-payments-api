@@ -1,0 +1,6 @@
+.env
+bin/
+obj/
+*.trace.jsonl
+.superpowers/
+evals/traces/
